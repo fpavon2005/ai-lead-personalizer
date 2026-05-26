@@ -63,4 +63,4 @@ If using a live Google Sheet, ensure your target sheet contains exactly these co
 ## 👤 Developer Profile
 Created as part of a Python Automation portfolio for independent remote contracts.
 👉 *LinkedIn: [Facundo Pavon](https://linkedin.com)*
-👉 *GitHub: [@facupavon](https://github.com/facupavon)*
+👉 *GitHub: [@fpavon2005](https://github.com/fpavon2005)*
